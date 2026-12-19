@@ -1,0 +1,1304 @@
+{
+ "categories": [
+  {
+   "id": "sermon",
+   "name": "Sermon",
+   "color": "#9a6a00",
+   "order": 1
+  },
+  {
+   "id": "talk",
+   "name": "Talk",
+   "color": "#0f6b63",
+   "order": 2
+  },
+  {
+   "id": "panel",
+   "name": "Panel",
+   "color": "#3346b5",
+   "order": 3
+  },
+  {
+   "id": "critical",
+   "name": "Critical Conversations",
+   "color": "#a3333d",
+   "order": 4
+  },
+  {
+   "id": "qa",
+   "name": "Q&A",
+   "color": "#6b3fa0",
+   "order": 5
+  },
+  {
+   "id": "interlude",
+   "name": "Interlude",
+   "color": "#b4572a",
+   "order": 6
+  },
+  {
+   "id": "break",
+   "name": "Break",
+   "color": "#6b7280",
+   "order": 8
+  },
+  {
+   "id": "performance",
+   "name": "Special performance",
+   "color": "#b0306f",
+   "order": 7
+  }
+ ],
+ "sessions": [
+  {
+   "id": "fri-01",
+   "day": "2026-12-25",
+   "start": "12:00",
+   "end": "12:45",
+   "code": "",
+   "title": "Friday Sermon",
+   "speakers": [
+    "Mufti Hussain Kamani"
+   ],
+   "category": "sermon",
+   "themes": [
+    "Worship"
+   ],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-02",
+   "day": "2026-12-25",
+   "start": "13:45",
+   "end": "15:00",
+   "code": "Session 1",
+   "title": "Prophets and Messengers and Their Covenants",
+   "speakers": [
+    "Imam Mohamed Magid",
+    "Shaykh Muhammad Ninowy",
+    "Shaykha Muslema Purmul"
+   ],
+   "category": "panel",
+   "themes": [
+    "Covenant"
+   ],
+   "subjects": [
+    "All Prophets"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-03",
+   "day": "2026-12-25",
+   "start": "15:00",
+   "end": "15:25",
+   "code": "Session 2",
+   "title": "Resurrecting the Dead: Lessons from Jesus, Son of Mary",
+   "speakers": [
+    "Dr. Ali Ataie"
+   ],
+   "category": "talk",
+   "themes": [
+    "Miracles",
+    "Afterlife"
+   ],
+   "subjects": [
+    "Jesus"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-04",
+   "day": "2026-12-25",
+   "start": "15:25",
+   "end": "15:45",
+   "code": "Session 3",
+   "title": "The Prophet Lot and a Society in the Grip of Lust",
+   "speakers": [
+    "Ustadh Amjad Tarsin"
+   ],
+   "category": "talk",
+   "themes": [
+    "Society and morality"
+   ],
+   "subjects": [
+    "Lot"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-05",
+   "day": "2026-12-25",
+   "start": "15:45",
+   "end": "17:45",
+   "code": "",
+   "title": "'Asr Prayer / Maghrib Prayer / Dinner Break",
+   "speakers": [],
+   "category": "break",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-06",
+   "day": "2026-12-25",
+   "start": "17:45",
+   "end": "18:10",
+   "code": "Session 4",
+   "title": "Jonah: When Everything Looks Dark, the Best Response Is to Repent",
+   "speakers": [
+    "Ustadh Feraidoon Mojadedi"
+   ],
+   "category": "talk",
+   "themes": [
+    "Repentance",
+    "Hardship"
+   ],
+   "subjects": [
+    "Jonah"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-07",
+   "day": "2026-12-25",
+   "start": "18:10",
+   "end": "18:35",
+   "code": "Session 5",
+   "title": "The Five Resolute Messengers",
+   "speakers": [
+    "Mufti Abdul Wahab Waheed"
+   ],
+   "category": "talk",
+   "themes": [
+    "Perseverance"
+   ],
+   "subjects": [
+    "Noah",
+    "Abraham",
+    "Moses",
+    "Jesus",
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-08",
+   "day": "2026-12-25",
+   "start": "18:35",
+   "end": "19:00",
+   "code": "Session 6",
+   "title": "Adam and Idris: From Refugee to Community",
+   "speakers": [
+    "Ustadh Ubaydullah Evans"
+   ],
+   "category": "talk",
+   "themes": [
+    "Community"
+   ],
+   "subjects": [
+    "Adam",
+    "Idris"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-09",
+   "day": "2026-12-25",
+   "start": "19:00",
+   "end": "20:00",
+   "code": "Session 7",
+   "title": "I Was Sent Only as a Teacher: Knowledge and Prophetic Inheritance",
+   "speakers": [
+    "Dr. Aisha Subhani",
+    "Shaykh Abdul Nasir Jangda"
+   ],
+   "category": "panel",
+   "themes": [
+    "Knowledge"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-10",
+   "day": "2026-12-25",
+   "start": "20:00",
+   "end": "20:45",
+   "code": "Session 8",
+   "title": "Finding Connection in the Age of Distraction",
+   "speakers": [
+    "Shaykh Yahya Rhodus",
+    "Shaykh Mikaeel Smith"
+   ],
+   "category": "panel",
+   "themes": [
+    "Modern life",
+    "Spirituality"
+   ],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-11",
+   "day": "2026-12-25",
+   "start": "20:45",
+   "end": "",
+   "code": "",
+   "title": "Interlude",
+   "speakers": [
+    "InTeam"
+   ],
+   "category": "interlude",
+   "themes": [
+    "Nasheed"
+   ],
+   "subjects": [],
+   "notes": "Time not listed on the official page; it sits between Sessions 8 and 9.",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-12",
+   "day": "2026-12-25",
+   "start": "20:45",
+   "end": "21:40",
+   "code": "Session 9",
+   "title": "Prophet Muhammad ﷺ: A Portrait of Perfection",
+   "speakers": [
+    "Imam Zaid Shakir",
+    "Shaykh Bilal Assad"
+   ],
+   "category": "panel",
+   "themes": [
+    "Character"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "fri-13",
+   "day": "2026-12-25",
+   "start": "21:40",
+   "end": "23:00",
+   "code": "Session 10",
+   "title": "Commanding Virtue and Forbidding Vice: The Prophetic Voice for Our Time",
+   "speakers": [
+    "Ustadha Dalia Mogahed",
+    "Ustadha Ieasha Prime",
+    "Mufti Hussain Kamani"
+   ],
+   "category": "panel",
+   "themes": [
+    "Justice",
+    "Modern life"
+   ],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-01",
+   "day": "2026-12-26",
+   "start": "10:00",
+   "end": "10:40",
+   "code": "Session 11",
+   "title": "The Prophet Job: Patience in Affliction",
+   "speakers": [
+    "Shaykh Yahya Rhodus"
+   ],
+   "category": "talk",
+   "themes": [
+    "Patience",
+    "Hardship"
+   ],
+   "subjects": [
+    "Job"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-02",
+   "day": "2026-12-26",
+   "start": "10:40",
+   "end": "11:20",
+   "code": "Session 12",
+   "title": "Noah: Constant Gratitude Despite Everything",
+   "speakers": [
+    "Dr. Rania Awaad"
+   ],
+   "category": "talk",
+   "themes": [
+    "Gratitude"
+   ],
+   "subjects": [
+    "Noah"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-03",
+   "day": "2026-12-26",
+   "start": "11:20",
+   "end": "12:00",
+   "code": "Session 13",
+   "title": "Tawĥīd and Prayer: The Foundation of the Muhammadan Covenant",
+   "speakers": [
+    "Shaykh Muhammad Ninowy"
+   ],
+   "category": "talk",
+   "themes": [
+    "Worship",
+    "Covenant"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-04",
+   "day": "2026-12-26",
+   "start": "12:00",
+   "end": "13:45",
+   "code": "",
+   "title": "Lunch and Dhuhr Prayer Break",
+   "speakers": [],
+   "category": "break",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-05",
+   "day": "2026-12-26",
+   "start": "13:45",
+   "end": "14:45",
+   "code": "Session 14",
+   "title": "Pharaoh and Moses: The Perpetual Struggle of the Apparently Powerful and Seemingly Powerless",
+   "speakers": [
+    "Shaykh Hamza Yusuf",
+    "Imam Mohamed Magid",
+    "Ustadha Dalia Mogahed"
+   ],
+   "category": "critical",
+   "themes": [
+    "Justice",
+    "Power"
+   ],
+   "subjects": [
+    "Moses"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-06",
+   "day": "2026-12-26",
+   "start": "14:45",
+   "end": "15:45",
+   "code": "Session 15",
+   "title": "Joseph and the Trials and Tribulations of Family",
+   "speakers": [
+    "Dr. Rania Awaad",
+    "Shaykh Abdul Nasir Jangda",
+    "Shaykh Mikaeel Smith"
+   ],
+   "category": "critical",
+   "themes": [
+    "Family"
+   ],
+   "subjects": [
+    "Joseph"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-07",
+   "day": "2026-12-26",
+   "start": "15:45",
+   "end": "17:30",
+   "code": "",
+   "title": "Extended Bazaar Break, 'Asr / Maghrib Prayer and Dinner",
+   "speakers": [],
+   "category": "break",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-08",
+   "day": "2026-12-26",
+   "start": "17:30",
+   "end": "18:00",
+   "code": "Session 16",
+   "title": "\"What's My Name?\": Remembering a Legend",
+   "speakers": [
+    "Sister Maryum Ali"
+   ],
+   "category": "talk",
+   "themes": [
+    "Legacy"
+   ],
+   "subjects": [
+    "Muhammad Ali"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-09",
+   "day": "2026-12-26",
+   "start": "18:00",
+   "end": "18:30",
+   "code": "Session 17",
+   "title": "Shu'ayb: When the Market is Rigged and the Rich Rob the Poor",
+   "speakers": [
+    "Shaykh Yasir Fahmy"
+   ],
+   "category": "talk",
+   "themes": [
+    "Justice",
+    "Wealth"
+   ],
+   "subjects": [
+    "Shu'ayb"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-10",
+   "day": "2026-12-26",
+   "start": "18:30",
+   "end": "19:45",
+   "code": "Session 18",
+   "title": "The Prophets Isaac and Ishmael: Filial Piety is to Do as Abraham Did",
+   "speakers": [
+    "Ustadha Ieasha Prime",
+    "Shaykh Ammar AlShukry"
+   ],
+   "category": "panel",
+   "themes": [
+    "Family"
+   ],
+   "subjects": [
+    "Isaac",
+    "Ishmael",
+    "Abraham"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-11",
+   "day": "2026-12-26",
+   "start": "19:45",
+   "end": "20:00",
+   "code": "",
+   "title": "Interlude",
+   "speakers": [
+    "InTeam"
+   ],
+   "category": "interlude",
+   "themes": [
+    "Nasheed"
+   ],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-12",
+   "day": "2026-12-26",
+   "start": "20:00",
+   "end": "20:30",
+   "code": "Session 19",
+   "title": "Jerusalem: Islam's Preservation of Pluralism for the First Qibla",
+   "speakers": [
+    "Shaykh Abdal Hakim Murad"
+   ],
+   "category": "talk",
+   "themes": [
+    "Pluralism",
+    "History"
+   ],
+   "subjects": [
+    "Jerusalem"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-13",
+   "day": "2026-12-26",
+   "start": "20:30",
+   "end": "21:00",
+   "code": "Session 20",
+   "title": "David: Trusting Allah Against the Odds",
+   "speakers": [
+    "Shaykh Bilal Assad"
+   ],
+   "category": "talk",
+   "themes": [
+    "Trust in God"
+   ],
+   "subjects": [
+    "David"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-14",
+   "day": "2026-12-26",
+   "start": "21:00",
+   "end": "21:45",
+   "code": "Session 21",
+   "title": "The Prophet Muhammad ﷺ: The Final Testament and the Last Covenant",
+   "speakers": [
+    "Shaykh Hamza Yusuf"
+   ],
+   "category": "talk",
+   "themes": [
+    "Covenant"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sat-15",
+   "day": "2026-12-26",
+   "start": "21:45",
+   "end": "23:00",
+   "code": "Session 22",
+   "title": "Everlasting Guidance: Holding to the Qur'an in the Latter Days",
+   "speakers": [
+    "Shaykh Sulaiman Moola",
+    "Imam Zaid Shakir"
+   ],
+   "category": "panel",
+   "themes": [
+    "Guidance",
+    "End times"
+   ],
+   "subjects": [
+    "Qur'an"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-01",
+   "day": "2026-12-27",
+   "start": "10:00",
+   "end": "10:40",
+   "code": "Session 23",
+   "title": "Hud and Salih: Steadfast Faith in the Face of Hubris and Mockery",
+   "speakers": [
+    "Shaykh Mikaeel Smith"
+   ],
+   "category": "talk",
+   "themes": [
+    "Perseverance"
+   ],
+   "subjects": [
+    "Hud",
+    "Salih"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-02",
+   "day": "2026-12-27",
+   "start": "10:40",
+   "end": "11:20",
+   "code": "Session 24",
+   "title": "Solomon: Reminding Our Rich Not to Be Distracted by Their Possessions",
+   "speakers": [
+    "Mufti Hussain Kamani"
+   ],
+   "category": "talk",
+   "themes": [
+    "Wealth"
+   ],
+   "subjects": [
+    "Solomon"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-03",
+   "day": "2026-12-27",
+   "start": "11:20",
+   "end": "12:00",
+   "code": "Session 25",
+   "title": "Ask Me Anything: Audience Questions, Our Answers",
+   "speakers": [
+    "Shaykh Yasir Fahmy",
+    "Imam Mohamed Magid",
+    "Shaykh Abdul Nasir Jangda"
+   ],
+   "category": "qa",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-04",
+   "day": "2026-12-27",
+   "start": "12:00",
+   "end": "13:45",
+   "code": "",
+   "title": "Lunch and Dhuhr Prayer Break",
+   "speakers": [],
+   "category": "break",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-05",
+   "day": "2026-12-27",
+   "start": "13:45",
+   "end": "14:45",
+   "code": "Session 26",
+   "title": "The Prophet Aaron: Holding the Community in Conflict Together",
+   "speakers": [
+    "Ustadha Ieasha Prime",
+    "Imam Zaid Shakir",
+    "Shaykh Abdal Hakim Murad"
+   ],
+   "category": "critical",
+   "themes": [
+    "Community"
+   ],
+   "subjects": [
+    "Aaron"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-06",
+   "day": "2026-12-27",
+   "start": "14:45",
+   "end": "15:45",
+   "code": "Session 27",
+   "title": "The Professions of Prophets: Rethinking Livelihood in the Age of Artificial Intelligence",
+   "speakers": [
+    "Shaykh Mikaeel Smith",
+    "Shaykh Yasir Fahmy",
+    "Ustadha Hosai Mojaddidi"
+   ],
+   "category": "critical",
+   "themes": [
+    "Work and livelihood",
+    "Modern life"
+   ],
+   "subjects": [
+    "All Prophets"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-07",
+   "day": "2026-12-27",
+   "start": "15:45",
+   "end": "17:30",
+   "code": "",
+   "title": "Extended Bazaar Break, 'Asr / Maghrib Prayer and Dinner",
+   "speakers": [],
+   "category": "break",
+   "themes": [],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-08",
+   "day": "2026-12-27",
+   "start": "17:30",
+   "end": "18:10",
+   "code": "",
+   "title": "Interlude",
+   "speakers": [
+    "Al Firdaus Ensemble"
+   ],
+   "category": "interlude",
+   "themes": [
+    "Nasheed"
+   ],
+   "subjects": [],
+   "notes": "Listed at the same time as Session 28 on the official page.",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-09",
+   "day": "2026-12-27",
+   "start": "17:30",
+   "end": "18:10",
+   "code": "Session 28",
+   "title": "The Prophet Abraham: Iconoclast and Covenant Keeper",
+   "speakers": [
+    "Dr. Ali Ataie"
+   ],
+   "category": "talk",
+   "themes": [
+    "Covenant"
+   ],
+   "subjects": [
+    "Abraham"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-10",
+   "day": "2026-12-27",
+   "start": "18:10",
+   "end": "18:35",
+   "code": "Session 29",
+   "title": "Apocalypse Now: The Madness of Hastening the End Times",
+   "speakers": [
+    "Dr. Asad Tarsin"
+   ],
+   "category": "talk",
+   "themes": [
+    "End times"
+   ],
+   "subjects": [],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-11",
+   "day": "2026-12-27",
+   "start": "18:35",
+   "end": "19:25",
+   "code": "Session 30",
+   "title": "The Women to Whom Angels Spoke",
+   "speakers": [
+    "Dr. Rania Awaad",
+    "Dr. Haifaa Younis"
+   ],
+   "category": "panel",
+   "themes": [
+    "Women"
+   ],
+   "subjects": [
+    "Mary"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-12",
+   "day": "2026-12-27",
+   "start": "19:25",
+   "end": "20:30",
+   "code": "Session 31",
+   "title": "Reasoning Like Abraham: Finding God in the Heavens",
+   "speakers": [
+    "Dr. Bruno Guiderdoni",
+    "Shaykh Hamza Yusuf"
+   ],
+   "category": "panel",
+   "themes": [
+    "Science and faith"
+   ],
+   "subjects": [
+    "Abraham"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-13",
+   "day": "2026-12-27",
+   "start": "20:30",
+   "end": "21:20",
+   "code": "Session 32",
+   "title": "The Last Sermon of the Final Messenger ﷺ",
+   "speakers": [
+    "Shaykh Sulaiman Moola"
+   ],
+   "category": "talk",
+   "themes": [
+    "Legacy"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "sun-14",
+   "day": "2026-12-27",
+   "start": "21:20",
+   "end": "23:00",
+   "code": "Session 33",
+   "title": "One God, Many Messengers: Islam and the Restoration of the Universal Covenant of the Prophets",
+   "speakers": [
+    "Dr. Haifaa Younis",
+    "Shaykh Sulaiman Moola",
+    "Dr. Aisha Subhani",
+    "Dr. Asad Tarsin",
+    "Ustadha Hosai Mojaddidi",
+    "Dr. Ali Ataie",
+    "Dr. Bruno Guiderdoni",
+    "Ustadh Amjad Tarsin",
+    "Ustadh Feraidoon Mojadedi",
+    "Imam Mohamed Magid",
+    "Shaykh Yahya Rhodus",
+    "Shaykh Muhammad Ninowy",
+    "Shaykh Mikaeel Smith",
+    "Dr. Rania Awaad",
+    "Shaykh Yasir Fahmy",
+    "Ustadha Ieasha Prime",
+    "Mufti Hussain Kamani",
+    "Shaykh Bilal Assad",
+    "Shaykh Abdal Hakim Murad",
+    "Imam Zaid Shakir",
+    "Shaykh Hamza Yusuf"
+   ],
+   "category": "panel",
+   "themes": [
+    "Covenant"
+   ],
+   "subjects": [
+    "All Prophets"
+   ],
+   "notes": "Closing session with the full speaker lineup.",
+   "venue": "",
+   "link": ""
+  },
+  {
+   "id": "perf-01",
+   "day": "2026-12-25",
+   "start": "17:30",
+   "end": "",
+   "code": "",
+   "title": "Once Upon a Time in Jerusalem",
+   "speakers": [
+    "Boona Mohammed",
+    "Shaykh Ammar AlShukry",
+    "Ilyas Mao",
+    "Amin Davis"
+   ],
+   "category": "performance",
+   "themes": [
+    "Storytelling",
+    "History"
+   ],
+   "subjects": [
+    "Jerusalem"
+   ],
+   "notes": "Theatrical performance. Orchestra $22.60, balcony $16.95. Separate ticket required, not included with the convention pass.",
+   "venue": "John Bassett Theatre, MTCC",
+   "link": "https://risstore.ca/products/special-ris-2026-live-performance-once-upon-a-time-in-jerusalem-orchestra"
+  },
+  {
+   "id": "perf-02",
+   "day": "2026-12-25",
+   "start": "20:30",
+   "end": "",
+   "code": "",
+   "title": "Mo Amer Live at RIS",
+   "speakers": [
+    "Mo Amer"
+   ],
+   "category": "performance",
+   "themes": [
+    "Comedy",
+    "Family friendly"
+   ],
+   "subjects": [],
+   "notes": "Family friendly stand-up comedy special. Reserved seating. Separate ticket required, not included with the convention pass.",
+   "venue": "John Bassett Theatre, MTCC",
+   "link": "https://www.tickettailor.com/events/risconvention/2531904"
+  },
+  {
+   "id": "perf-03",
+   "day": "2026-12-26",
+   "start": "13:30",
+   "end": "",
+   "code": "",
+   "title": "Once Upon a Time in Makkah: A Theatrical Journey Through the Seerah",
+   "speakers": [
+    "Boona Mohammed",
+    "Shaykh Ammar AlShukry",
+    "Ilyas Mao",
+    "Amin Davis"
+   ],
+   "category": "performance",
+   "themes": [
+    "Storytelling",
+    "Seerah"
+   ],
+   "subjects": [
+    "Muhammad ﷺ",
+    "Makkah"
+   ],
+   "notes": "Orchestra $22.60, balcony $16.95. Separate ticket required, not included with the convention pass.",
+   "venue": "John Bassett Theatre, MTCC",
+   "link": "https://risstore.ca/products/special-ris-2026-live-performance-once-upon-a-time-in-makkah-orchestra"
+  },
+  {
+   "id": "perf-04",
+   "day": "2026-12-26",
+   "start": "17:30",
+   "end": "",
+   "code": "",
+   "title": "In Praise of the Beloved: Mawlid with InTeam",
+   "speakers": [
+    "InTeam"
+   ],
+   "category": "performance",
+   "themes": [
+    "Nasheed",
+    "Mawlid"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "Orchestra $16.95, balcony $11.30. Separate ticket required, not included with the convention pass.",
+   "venue": "John Bassett Theatre, MTCC",
+   "link": "https://risstore.ca/products/special-ris-2026-live-performance-in-praise-of-the-beloved-by-inteam-orchestra"
+  },
+  {
+   "id": "perf-05",
+   "day": "2026-12-27",
+   "start": "13:30",
+   "end": "",
+   "code": "",
+   "title": "In Praise of the Beloved: Al Firdaus Ensemble",
+   "speakers": [
+    "Al Firdaus Ensemble"
+   ],
+   "category": "performance",
+   "themes": [
+    "Music",
+    "Mawlid"
+   ],
+   "subjects": [
+    "Muhammad ﷺ"
+   ],
+   "notes": "Orchestra $16.95, balcony $11.30. Separate ticket required, not included with the convention pass.",
+   "venue": "John Bassett Theatre, MTCC",
+   "link": "https://risstore.ca/products/special-ris-2026-live-performance-in-praise-of-the-beloved-by-al-firdaus-ensemble-orchestra"
+  }
+ ],
+ "speakers": [
+  {
+   "id": "shaykh-abdal-hakim-murad",
+   "name": "Shaykh Abdal Hakim Murad",
+   "bio": "Dean of Cambridge Muslim College, which trains imams for UK mosques. Named Britain's most influential Muslim thinker in 2010 and has translated parts of al-Ghazali's Ihya'.",
+   "ris": "https://risconvention.com/shaykh-abdal-hakim-murad/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Abdal+Hakim+Murad+lecture"
+  },
+  {
+   "id": "shaykh-hamza-yusuf",
+   "name": "Shaykh Hamza Yusuf",
+   "bio": "President, co-founder and senior faculty member of Zaytuna College in Berkeley, and an adviser to the Center for Islamic Studies at the Graduate Theological Union.",
+   "ris": "https://risconvention.com/shaykh-hamza-yusuf/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Hamza+Yusuf+lecture"
+  },
+  {
+   "id": "imam-zaid-shakir",
+   "name": "Imam Zaid Shakir",
+   "bio": "Longtime Zaytuna College teacher who has taught Arabic, spirituality, contemporary Muslim thought and Shafi'i fiqh, and now teaches Islamic history and politics.",
+   "ris": "https://risconvention.com/zaid-shakir/",
+   "youtube": "https://www.youtube.com/results?search_query=Imam+Zaid+Shakir+lecture"
+  },
+  {
+   "id": "shaykh-bilal-assad",
+   "name": "Shaykh Bilal Assad",
+   "bio": "Born in Melbourne, Australia. Started Islamic studies at a young age and studied Shariah in Lebanon before further university study.",
+   "ris": "https://risconvention.com/shaykh-bilal-asad/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Bilal+Assad+lecture"
+  },
+  {
+   "id": "shaykh-sulaiman-moola",
+   "name": "Shaykh Sulaiman Moola",
+   "bio": "Memorized the Qur'an by age 14, then spent seven years in traditional study of the sacred sciences.",
+   "ris": "https://risconvention.com/shaykh-sulaiman-mulla/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Sulaiman+Moola+lecture"
+  },
+  {
+   "id": "shaykh-muhammad-ninowy",
+   "name": "Shaykh Muhammad Ninowy",
+   "bio": "Syrian-born scholar who first studied under his father, Sayyed Yahya, and then with many senior scholars.",
+   "ris": "https://risconvention.com/shaykh-muhammad-ninowy/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Muhammad+Ninowy+lecture"
+  },
+  {
+   "id": "dr-bruno-guiderdoni",
+   "name": "Dr. Bruno Guiderdoni",
+   "bio": "Astrophysicist and Director of Research at the Paris Institute of Astrophysics, working on how galaxies form and evolve, with more than 80 published papers.",
+   "ris": "https://risconvention.com/dr-bruno-guiderdoni/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Bruno+Guiderdoni+lecture"
+  },
+  {
+   "id": "imam-mohamed-magid",
+   "name": "Imam Mohamed Magid",
+   "bio": "Sudanese-born American imam who came to the US in 1987, trained in the Islamic disciplines as a resident scholar in Medina.",
+   "ris": "https://risconvention.com/imam-mohamed-magid/",
+   "youtube": "https://www.youtube.com/results?search_query=Imam+Mohamed+Magid+lecture"
+  },
+  {
+   "id": "shaykh-yahya-rhodus",
+   "name": "Shaykh Yahya Rhodus",
+   "bio": "Kansas City native who embraced Islam at 19 in California and began his studies with Shaykh Hamza Yusuf.",
+   "ris": "https://risconvention.com/sh-yahya-rhodus/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Yahya+Rhodus+lecture"
+  },
+  {
+   "id": "sister-maryum-ali",
+   "name": "Sister Maryum Ali",
+   "bio": "Eldest of Muhammad Ali's nine children and a social worker with 15 years in youth delinquency prevention and family development.",
+   "ris": "https://risconvention.com/maryum-ali/",
+   "youtube": "https://www.youtube.com/results?search_query=Sister+Maryum+Ali+lecture"
+  },
+  {
+   "id": "mufti-hussain-kamani",
+   "name": "Mufti Hussain Kamani",
+   "bio": "Born in Elizabethtown, Kentucky, to a mother who embraced Islam and a Muslim father, he travelled widely in pursuit of sacred knowledge.",
+   "ris": "https://risconvention.com/mufti-hussain-kamani/",
+   "youtube": "https://www.youtube.com/results?search_query=Mufti+Hussain+Kamani+lecture"
+  },
+  {
+   "id": "ustadha-ieasha-prime",
+   "name": "Ustadha Ieasha Prime",
+   "bio": "Speaker and scholar, founder and executive director of the Yan Taru Project, and a resident scholar.",
+   "ris": "https://risconvention.com/ustadha-ieasha-prime/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadha+Ieasha+Prime+lecture"
+  },
+  {
+   "id": "shaykh-abdul-nasir-jangda",
+   "name": "Shaykh Abdul Nasir Jangda",
+   "bio": "Founder and President of Qalam, teaching Sahih Bukhari, advanced tafsir, usul, fiqh and aqidah at Qalam Seminary.",
+   "ris": "https://risconvention.com/shaykh-abdul-nasir-jangda/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Abdul+Nasir+Jangda+lecture"
+  },
+  {
+   "id": "ustadha-dalia-mogahed",
+   "name": "Ustadha Dalia Mogahed",
+   "bio": "Led the Gallup Center for Muslim Studies as senior analyst and executive director, heading its landmark global survey of Muslim opinion.",
+   "ris": "https://risconvention.com/sister-dalia-mogahed/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadha+Dalia+Mogahed+lecture"
+  },
+  {
+   "id": "shaykh-mikaeel-smith",
+   "name": "Shaykh Mikaeel Smith",
+   "bio": "Instructor at Qalam Seminary, teaching tafsir, seerah, aqidah and hadith.",
+   "ris": "https://risconvention.com/shaykh-mikaeel-smith/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Mikaeel+Smith+lecture"
+  },
+  {
+   "id": "ustadh-ubaydullah-evans",
+   "name": "Ustadh Ubaydullah Evans",
+   "bio": "ALIM's first scholar-in-residence and now its executive director. Embraced Islam in high school and began studying the foundational texts right away.",
+   "ris": "https://risconvention.com/ustadh-ubaydullah-evans/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadh+Ubaydullah+Evans+lecture"
+  },
+  {
+   "id": "shaykha-muslema-purmul",
+   "name": "Shaykha Muslema Purmul",
+   "bio": "Graduated from UC San Diego in Religious Studies and Middle Eastern Studies, then went to Egypt for traditional study.",
+   "ris": "https://risconvention.com/shaykha-muslema-permul/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykha+Muslema+Purmul+lecture"
+  },
+  {
+   "id": "dr-haifaa-younis",
+   "name": "Dr. Haifaa Younis",
+   "bio": "US board-certified obstetrician and gynecologist with roots in Iraq, who has studied with a range of Islamic scholars.",
+   "ris": "https://risconvention.com/dr-haifaa-younis/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Haifaa+Younis+lecture"
+  },
+  {
+   "id": "dr-rania-awaad",
+   "name": "Dr. Rania Awaad",
+   "bio": "Clinical Professor of Psychiatry at Stanford School of Medicine, where she directs its Muslim mental health lab.",
+   "ris": "https://risconvention.com/dr-rania-awaad/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Rania+Awaad+lecture"
+  },
+  {
+   "id": "shaykh-yasir-fahmy",
+   "name": "Shaykh Yasir Fahmy",
+   "bio": "Instructor in Muslim Studies at Harvard Divinity School, who began studying Arabic and the Islamic sciences in high school.",
+   "ris": "https://risconvention.com/imam-yasir-fahmy/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Yasir+Fahmy+lecture"
+  },
+  {
+   "id": "ustadh-feraidoon-mojadedi",
+   "name": "Ustadh Feraidoon Mojadedi",
+   "bio": "Bay Area community leader, lecturer and entrepreneur, born in Herat, Afghanistan, whose family emigrated during the Soviet invasion.",
+   "ris": "https://risconvention.com/feraidoon-mojadedi/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadh+Feraidoon+Mojadedi+lecture"
+  },
+  {
+   "id": "dr-ali-ataie",
+   "name": "Dr. Ali Ataie",
+   "bio": "More than twenty years of interfaith work, including dialogues and debates with Christian scholars.",
+   "ris": "https://risconvention.com/dr-ali-ataie/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Ali+Ataie+lecture"
+  },
+  {
+   "id": "ustadh-amjad-tarsin",
+   "name": "Ustadh Amjad Tarsin",
+   "bio": "Raised in Ann Arbor, Michigan, with a University of Michigan BA in English Literature and Islamic Studies.",
+   "ris": "https://risconvention.com/ustadh-amjad-tarsin/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadh+Amjad+Tarsin+lecture"
+  },
+  {
+   "id": "shaykh-ammar-alshukry",
+   "name": "Shaykh Ammar AlShukry",
+   "bio": "Sudanese-American from Queens, New York. A director at AlMaghrib and imam at Clear Lake Islamic Center.",
+   "ris": "https://risconvention.com/ustadh-ammar-alshukry/",
+   "youtube": "https://www.youtube.com/results?search_query=Shaykh+Ammar+AlShukry+lecture"
+  },
+  {
+   "id": "mufti-abdul-wahab-waheed",
+   "name": "Mufti Abdul Wahab Waheed",
+   "bio": "Raised in Ann Arbor, Michigan. Began his Islamic studies and memorized the Qur'an at Jaamiah al-Uloom al-Islamiyyah in Canada.",
+   "ris": "https://risconvention.com/abdul-wahab-waheed/",
+   "youtube": "https://www.youtube.com/results?search_query=Mufti+Abdul+Wahab+Waheed+lecture"
+  },
+  {
+   "id": "dr-asad-tarsin",
+   "name": "Dr. Asad Tarsin",
+   "bio": "Focuses on teaching new and beginner Muslims and on sharing the beauty of Islam with the wider public.",
+   "ris": "https://risconvention.com/dr-asad-tarsin/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Asad+Tarsin+lecture"
+  },
+  {
+   "id": "dr-aisha-subhani",
+   "name": "Dr. Aisha Subhani",
+   "bio": "Emergency medicine physician in Fort Lauderdale, Florida, affiliated with several hospitals in the area.",
+   "ris": "https://risconvention.com/aisha-subhani/",
+   "youtube": "https://www.youtube.com/results?search_query=Dr.+Aisha+Subhani+lecture"
+  },
+  {
+   "id": "ustadha-hosai-mojaddidi",
+   "name": "Ustadha Hosai Mojaddidi",
+   "bio": "RIS has not posted her biography yet.",
+   "ris": "https://risconvention.com/ustadha-hosai-mojaddidi/",
+   "youtube": "https://www.youtube.com/results?search_query=Ustadha+Hosai+Mojaddidi+lecture"
+  },
+  {
+   "id": "inteam",
+   "name": "InTeam",
+   "bio": "Nasheed group performing the interludes and the \"In Praise of the Beloved\" Mawlid special performance.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=InTeam+nasheed"
+  },
+  {
+   "id": "al-firdaus-ensemble",
+   "name": "Al Firdaus Ensemble",
+   "bio": "Music ensemble performing the Sunday interlude and the \"In Praise of the Beloved\" special performance.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=Al+Firdaus+Ensemble"
+  },
+  {
+   "id": "mo-amer",
+   "name": "Mo Amer",
+   "bio": "Stand-up comedian headlining a family friendly comedy special at RIS.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=Mo+Amer"
+  },
+  {
+   "id": "boona-mohammed",
+   "name": "Boona Mohammed",
+   "bio": "Spoken word poet and performer in the Once Upon a Time theatrical shows.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=Boona+Mohammed+poet"
+  },
+  {
+   "id": "ilyas-mao",
+   "name": "Ilyas Mao",
+   "bio": "Performer in the Once Upon a Time theatrical shows.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=Ilyas+Mao"
+  },
+  {
+   "id": "amin-davis",
+   "name": "Amin Davis",
+   "bio": "Performer in the Once Upon a Time theatrical shows.",
+   "ris": "",
+   "youtube": "https://www.youtube.com/results?search_query=Amin+Davis"
+  }
+ ],
+ "updated": "December 19, 2026"
+}

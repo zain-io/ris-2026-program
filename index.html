@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIS 2026 program</title>
+<meta name="claude:search" content="A cleaner, filterable program for the Reviving the Islamic Spirit convention, December 25 to 27, 2026. Browse sessions by day, filter by category, theme, subject or speaker, star sessions for a personal schedule, and read speaker bios with links to their talks. Editors can add or change sessions, categories, themes, subjects and speakers. Includes ticketed special performances such as theatre, comedy and Mawlid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1716);--ink:light-dark(#14201f,#e8efed);--mute:light-dark(#5b6766,#9aaaa7);--line:light-dark(#e3e8e7,#23302f);--card:light-dark(#ffffff,#122120);--soft:light-dark(#f2f6f5,#162826);--deep:#0e3b37;--gold:light-dark(#9a6a00,#e2b84a);--goldbg:#c99a2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--goldbg);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#f3efe2;padding:28px 0 0}
+header .top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+header h1{font-size:clamp(32px,6vw,48px);line-height:1.05}
+header p{margin:6px 0 0;color:#cfd9d5;font-size:15px}
+header .act{display:flex;gap:8px;flex-wrap:wrap}
+.hbtn{background:transparent;border:1px solid #6f8f8a;color:#f3efe2;border-radius:999px;padding:0 16px;min-height:44px;font-weight:600;font-size:14px}
+.hbtn.on{background:var(--goldbg);border-color:var(--goldbg);color:#1b1404}
+nav.tabs{display:flex;gap:4px;margin-top:22px}
+nav.tabs a{flex:none;color:#cfd9d5;text-decoration:none;padding:12px 16px;border-radius:10px 10px 0 0;font-weight:600;font-size:15px;min-height:44px}
+nav.tabs a small{display:block;font-weight:400;font-size:12px;opacity:.8}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+#status{font-size:13px;color:var(--mute);padding:10px 0 0}
+#status b{color:var(--gold);font-weight:600}
+</style>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>RIS 2026 program</h1>
+        <p>Reviving the Islamic Spirit · December 25 to 27 · All times EST and tentative</p>
+      </div>
+      <div class="act">
+        <button class="hbtn" id="b-edit" hidden>Edit mode</button>
+      </div>
+    </div>
+    <nav class="tabs scroll" id="tabs" aria-label="Days"></nav>
+  </div>
+</header>
+
+<style>
+.filters{position:relative;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0;z-index:5}
+@media(min-width:900px){.filters{position:sticky;top:0}}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.frow+.frow{margin-top:10px}
+#q{flex:1 1 220px;min-height:44px;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:0 14px;font-size:16px}
+select.f{min-height:44px;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:0 10px;font-size:15px;flex:1 1 150px;max-width:240px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 14px;min-height:38px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tog{display:inline-flex;align-items:center;gap:6px;font-size:14px;min-height:44px;padding:0 4px}
+.tog input{width:18px;height:18px;accent-color:var(--deep)}
+#count{font-size:13px;color:var(--mute);margin-left:auto}
+#clear{border:0;background:none;color:var(--gold);font-weight:600;font-size:14px;min-height:44px;padding:0 6px}
+</style>
+<section class="filters" id="filters">
+  <div class="wrap">
+    <div class="frow">
+      <input id="q" type="search" placeholder="Search titles, speakers, themes" aria-label="Search">
+      <select class="f" id="f-theme" aria-label="Theme"></select>
+      <select class="f" id="f-subject" aria-label="Subject"></select>
+      <select class="f" id="f-speaker" aria-label="Speaker"></select>
+    </div>
+    <div class="frow">
+      <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+    </div>
+    <div class="frow">
+      <label class="tog"><input type="checkbox" id="t-breaks"> Hide breaks</label>
+      <label class="tog"><input type="checkbox" id="t-tix"> Hide ticketed shows</label>
+      <label class="tog"><input type="checkbox" id="t-picks"> My picks only</label>
+      <button id="clear" hidden>Clear filters</button>
+      <span id="count"></span>
+    </div>
+  </div>
+</section>
+
+<style>
+main{padding:8px 0 64px}
+.day{margin-top:26px}
+.day h2{font-size:28px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.day h2 small{font-family:Inter,sans-serif;font-size:14px;color:var(--mute)}
+.list{margin-top:12px;display:grid;gap:10px}
+.s{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 16px}
+.s .t{font-size:13px;color:var(--mute);line-height:1.35}
+.s .t b{display:block;font-size:16px;color:var(--ink);font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12px;color:var(--mute)}
+.pill{color:#fff;border-radius:999px;padding:2px 10px;font-weight:600;font-size:12px}
+.s h3{font-size:clamp(19px,2.6vw,22px);margin-top:6px}
+.sp{margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 6px}
+.spk{border:0;background:none;padding:2px 0;color:var(--gold);font-weight:600;font-size:14px;text-align:left;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.spk:hover{text-decoration-color:currentColor}
+.spk+.spk::before{content:"·";color:var(--mute);margin-right:6px;font-weight:400}
+.tags{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:2px 8px;font-size:12.5px;min-height:28px}
+.tag.subj{border-color:transparent;background:light-dark(#fbf1d8,#2e2610);color:light-dark(#6d4c00,#f0d58f)}
+.note{margin-top:8px;font-size:13px;color:var(--mute)}
+.tix{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:13.5px;color:var(--mute)}
+.tix .lk{min-height:40px}
+.side{display:flex;flex-direction:column;gap:6px}
+.ib{width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px;display:grid;place-items:center;font-size:20px;line-height:1;color:var(--mute)}
+.ib.on{color:var(--goldbg);border-color:var(--goldbg)}
+.s.brk{background:var(--soft);border-style:dashed;padding-block:10px}
+.s.brk h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;margin:0}
+.s.mine{border-color:var(--goldbg);box-shadow:0 0 0 1px var(--goldbg)}
+.addrow{margin-top:10px}
+.addbtn{border:1px dashed var(--goldbg);background:none;color:var(--gold);border-radius:12px;min-height:44px;width:100%;font-weight:600}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+@media(max-width:560px){.s{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}.s .t{grid-column:1/-1;display:flex;gap:8px;align-items:baseline}.s .t b{display:inline;font-size:15px}}
+.src{font-size:12.5px;color:var(--mute);margin-top:28px}
+.src a{color:var(--gold)}
+</style>
+<main class="wrap" id="main">
+  <div id="status">Loading the program…</div>
+  <div id="view"></div>
+  <p class="src">Times and sessions from the official <a href="https://risconvention.com/program/">RIS program</a>; all timings are tentative. Special performances come from the RIS Special Performances page and the RIS store; they need separate tickets. Bios are short summaries of the speakers' RIS pages; YouTube links open a search of each speaker's talks. Categories, themes and subjects were added for browsing.</p>
+</main>
+
+<style>
+.spgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:16px}
+.spc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.spc h3{font-size:21px}
+.spc p{margin:0;font-size:14.5px}
+.spc .n{font-size:13px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.lk{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;background:var(--soft)}
+.lk.yt{background:#c4302b;border-color:#c4302b;color:#fff}
+.lk.btn{cursor:pointer}
+</style>
+
+<style>
+dialog{border:0;border-radius:18px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(5,20,18,.55)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1}
+.dh h2{font-size:24px}
+.db{padding:16px 18px;display:grid;gap:12px}
+.db label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mute)}
+.db input,.db select,.db textarea{font-size:16px;font-weight:400;color:var(--ink);border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:10px 12px;min-height:44px}
+.db textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.df{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--line)}
+.btn{min-height:44px;border-radius:10px;padding:0 18px;font-weight:600;border:1px solid var(--line);background:var(--soft)}
+.btn.pri{background:var(--deep);border-color:var(--deep);color:#fff}
+.btn.del{background:none;border-color:#b3261e;color:#b3261e;margin-right:auto}
+.btn.del.arm{background:#b3261e;color:#fff}
+.hint{font-size:12.5px;color:var(--mute);font-weight:400}
+.catrow{display:grid;grid-template-columns:minmax(0,1fr) 54px 44px;gap:8px;align-items:center}
+.catrow input[type=color]{padding:4px;height:44px;width:54px}
+.x{width:44px;height:44px;border:1px solid var(--line);background:var(--soft);border-radius:10px;font-size:18px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:14px;max-width:calc(100vw - 32px);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+</style>
+
+<dialog id="d-sess" aria-labelledby="ds-h">
+  <form id="f-sess" method="dialog">
+    <div class="dh"><h2 id="ds-h">Edit session</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="db">
+      <div class="two">
+        <label>Date<input id="e-day" type="date" required></label>
+        <label>Session label<input id="e-code" placeholder="Session 12"></label>
+      </div>
+      <div class="two">
+        <label>Start<input id="e-start" type="time" required></label>
+        <label>End<input id="e-end" type="time"></label>
+      </div>
+      <label>Title<input id="e-title" required></label>
+      <label>Speakers <span class="hint">One per line</span><textarea id="e-speakers"></textarea></label>
+      <label>Category<select id="e-cat"></select></label>
+      <label>Themes <span class="hint">Comma separated, for example Family, Justice</span><input id="e-themes" list="dl-themes"></label>
+      <label>Subjects <span class="hint">Prophets, people or places the session is about</span><input id="e-subjects" list="dl-subjects"></label>
+      <label>Venue <span class="hint">Leave blank for the main hall</span><input id="e-venue"></label>
+      <label>Tickets or details link<input id="e-link" type="url" placeholder="https://..."></label>
+      <label>Notes<textarea id="e-notes"></textarea></label>
+    </div>
+    <div class="df">
+      <button type="button" class="btn del" id="e-del">Delete</button>
+      <button type="button" class="btn" data-close>Cancel</button>
+      <button type="submit" class="btn pri">Save</button>
+    </div>
+  </form>
+</dialog>
+<datalist id="dl-themes"></datalist><datalist id="dl-subjects"></datalist>
+
+<dialog id="d-cats" aria-labelledby="dc-h">
+  <form id="f-cats" method="dialog">
+    <div class="dh"><h2 id="dc-h">Categories</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="db" id="catlist"></div>
+    <div class="df">
+      <button type="button" class="btn" id="c-add" style="margin-right:auto">Add category</button>
+      <button type="button" class="btn" data-close>Cancel</button>
+      <button type="submit" class="btn pri">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="d-spk" aria-labelledby="dp-h">
+  <div class="dh"><h2 id="dp-h"></h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+  <div class="db" id="dp-body"></div>
+</dialog>
+
+<dialog id="d-spe" aria-labelledby="de-h">
+  <form id="f-spe" method="dialog">
+    <div class="dh"><h2 id="de-h">Edit speaker</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <div class="db">
+      <label>Name <span class="hint">Must match the name used on sessions</span><input id="p-name" required></label>
+      <label>Bio<textarea id="p-bio"></textarea></label>
+      <label>YouTube link<input id="p-yt" type="url" placeholder="https://www.youtube.com/..."></label>
+      <label>RIS bio page<input id="p-ris" type="url"></label>
+    </div>
+    <div class="df">
+      <button type="button" class="btn del" id="p-del">Delete</button>
+      <button type="button" class="btn" data-close>Cancel</button>
+      <button type="submit" class="btn pri">Save</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+let seed = { sessions: [], categories: [], speakers: [] };
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//.test(String(u||'')) ? String(u) : '';
+const list = v => Array.isArray(v) ? v.filter(x => typeof x === 'string' && x.trim()) : [];
+const csv = s => [...new Set(String(s||'').split(/[,\n]/).map(x => x.trim()).filter(Boolean))];
+
+let sessions = [], cats = [], speakers = [];
+let db = null, live = false, editing = false, gotS = false, gotC = false, gotP = false;
+const st = { view: '', q: '', cats: new Set(), theme: '', subject: '', speaker: '', hideBreaks: false, hideTix: false, picks: false };
+
+let picks = new Set();
+try { picks = new Set(JSON.parse(localStorage.getItem('ris26-picks') || '[]')); } catch {}
+const savePicks = () => { try { localStorage.setItem('ris26-picks', JSON.stringify([...picks])); } catch {} };
+try { const f = JSON.parse(localStorage.getItem('ris26-filters') || '{}'); st.hideBreaks = !!f.hideBreaks; } catch {}
+
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('show'), 3200); }
+
+/* ---------- helpers ---------- */
+const parseDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return new Date(y, (m||1) - 1, dd||1); };
+const dayKey = d => parseDay(d).toLocaleDateString('en-US', { weekday: 'short' }).toLowerCase();
+const dayLong = d => parseDay(d).toLocaleDateString('en-US', { weekday: 'long' });
+const dayDate = d => parseDay(d).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+const t12 = t => { if (!t) return ''; const [h, m] = t.split(':').map(Number); return `${(h % 12) || 12}:${String(m).padStart(2,'0')} ${h < 12 ? 'AM' : 'PM'}`; };
+const mins = t => { if (!t) return null; const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+const catOf = id => cats.find(c => c.id === id);
+const isBreak = s => s.category === 'break';
+const sorted = () => sessions.slice().sort((a, b) => (a.day > b.day ? 1 : a.day < b.day ? -1 : 0) || (mins(a.start) - mins(b.start)) || String(a.id).localeCompare(String(b.id)));
+const days = () => [...new Set(sessions.map(s => s.day))].sort();
+const spkByName = n => speakers.find(p => p.name === n);
+const ytFor = n => { const p = spkByName(n); return safeUrl(p?.youtube) || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(n + ' lecture'); };
+
+/* ---------- routing ---------- */
+function readHash() {
+  const h = location.hash.slice(1);
+  const ds = days().map(dayKey);
+  st.view = (h === 'all' || h === 'speakers' || ds.includes(h)) ? h : (ds[0] || 'all');
+}
+addEventListener('hashchange', () => { readHash(); render(); scrollTo({ top: 0 }); });
+
+/* ---------- filters ---------- */
+function fill(sel, label, items, cur) {
+  sel.innerHTML = `<option value="">${esc(label)}</option>` + items.map(x => `<option${x === cur ? ' selected' : ''}>${esc(x)}</option>`).join('');
+}
+function buildFilters() {
+  const all = sessions;
+  const themes = [...new Set(all.flatMap(s => list(s.themes)))].sort();
+  const subjects = [...new Set(all.flatMap(s => list(s.subjects)))].sort();
+  const spk = [...new Set(all.flatMap(s => list(s.speakers)))].sort((a, b) => a.replace(/^(Shaykh|Shaykha|Sh\.|Imam|Ustadh|Ustadha|Dr\.|Mufti|Sister) /, '').localeCompare(b.replace(/^(Shaykh|Shaykha|Sh\.|Imam|Ustadh|Ustadha|Dr\.|Mufti|Sister) /, '')));
+  if (st.theme && !themes.includes(st.theme)) st.theme = '';
+  if (st.subject && !subjects.includes(st.subject)) st.subject = '';
+  if (st.speaker && !spk.includes(st.speaker)) st.speaker = '';
+  fill($('f-theme'), 'All themes', themes, st.theme);
+  fill($('f-subject'), 'All subjects', subjects, st.subject);
+  fill($('f-speaker'), 'All speakers', spk, st.speaker);
+  $('dl-themes').innerHTML = themes.map(x => `<option value="${esc(x)}">`).join('');
+  $('dl-subjects').innerHTML = subjects.map(x => `<option value="${esc(x)}">`).join('');
+  const cs = cats.slice().sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  $('cats').innerHTML = cs.map(c => `<button class="chip" data-cat="${esc(c.id)}" aria-pressed="${st.cats.has(c.id)}"><i style="background:${esc(c.color)}"></i>${esc(c.name)}</button>`).join('')
+    + (editing ? `<button class="chip" id="b-cats">Edit categories</button>` : '');
+  $('t-breaks').checked = st.hideBreaks; $('t-tix').checked = st.hideTix; $('t-picks').checked = st.picks;
+}
+function match(s) {
+  if (st.cats.size && !st.cats.has(s.category)) return false;
+  if (st.hideBreaks && isBreak(s)) return false;
+  if (st.picks && !picks.has(s.id)) return false;
+  if (st.hideTix && s.category === 'performance') return false;
+  if (st.theme && !list(s.themes).includes(st.theme)) return false;
+  if (st.subject && !list(s.subjects).includes(st.subject)) return false;
+  if (st.speaker && !list(s.speakers).includes(st.speaker)) return false;
+  if (st.q) {
+    const hay = [s.title, s.code, s.notes, catOf(s.category)?.name, ...list(s.speakers), ...list(s.themes), ...list(s.subjects)].join(' ').toLowerCase();
+    if (!st.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+const filtering = () => !!(st.q || st.cats.size || st.theme || st.subject || st.speaker || st.picks);
+
+/* ---------- render ---------- */
+function tabs() {
+  const ds = days();
+  const items = ds.map(d => [dayKey(d), dayLong(d), dayDate(d)]).concat([['all', 'All days', `${ds.length} days`], ['speakers', 'Speakers', `${speakers.length} people`]]);
+  $('tabs').innerHTML = items.map(([k, a, b]) => `<a href="#${k}"${k === st.view ? ' aria-current="page"' : ''}>${esc(a)}<small>${esc(b)}</small></a>`).join('');
+}
+function card(s) {
+  const c = catOf(s.category);
+  const color = esc(c?.color || '#6b7280');
+  const dur = (s.end && s.start) ? mins(s.end) - mins(s.start) : null;
+  const mine = picks.has(s.id);
+  const star = `<button class="ib${mine ? ' on' : ''}" data-star="${esc(s.id)}" aria-pressed="${mine}" aria-label="${mine ? 'Remove from' : 'Add to'} my picks">${mine ? '★' : '☆'}</button>`;
+  const ed = editing ? `<button class="ib" data-edit="${esc(s.id)}" aria-label="Edit session">✎</button>` : '';
+  if (isBreak(s)) {
+    return `<article class="s brk"><div class="t"><b>${esc(t12(s.start))}</b>${s.end ? 'to ' + esc(t12(s.end)) : ''}</div><div><h3>${esc(s.title)}</h3></div><div class="side">${ed}</div></article>`;
+  }
+  const spk = list(s.speakers).map(n => `<button class="spk" data-spk="${esc(n)}">${esc(n)}</button>`).join('');
+  const tags = list(s.subjects).map(x => `<button class="tag subj" data-subject="${esc(x)}">${esc(x)}</button>`).join('') + list(s.themes).map(x => `<button class="tag" data-theme="${esc(x)}">${esc(x)}</button>`).join('');
+  return `<article class="s${mine ? ' mine' : ''}">
+    <div class="t"><b>${esc(t12(s.start))}</b>${s.end ? 'to ' + esc(t12(s.end)) : ''}${dur > 0 ? `<br>${dur} min` : ''}</div>
+    <div>
+      <div class="meta"><span class="pill" style="background:${color}">${esc(c?.name || 'Uncategorized')}</span>${s.code ? `<span>${esc(s.code)}</span>` : ''}</div>
+      <h3>${esc(s.title)}</h3>
+      ${spk ? `<div class="sp">${spk}</div>` : ''}
+      ${tags ? `<div class="tags">${tags}</div>` : ''}
+      ${s.notes ? `<p class="note">${esc(s.notes)}</p>` : ''}
+      ${(s.venue || safeUrl(s.link)) ? `<div class="tix">${s.venue ? `<span>📍 ${esc(s.venue)}</span>` : ''}${safeUrl(s.link) ? `<a class="lk" href="${esc(safeUrl(s.link))}" target="_blank" rel="noopener">Tickets and details</a>` : ''}</div>` : ''}
+    </div>
+    <div class="side">${star}${ed}</div>
+  </article>`;
+}
+function renderProgram() {
+  const ds = days().filter(d => st.view === 'all' || dayKey(d) === st.view);
+  const all = sorted();
+  let shown = 0, total = 0;
+  const html = ds.map(d => {
+    const items = all.filter(s => s.day === d);
+    total += items.filter(s => !isBreak(s)).length;
+    const vis = items.filter(match);
+    shown += vis.filter(s => !isBreak(s)).length;
+    if (!vis.length && !editing) return '';
+    return `<section class="day"><h2>${esc(dayLong(d))} <small>${esc(dayDate(d))}</small></h2>
+      <div class="list">${vis.map(card).join('') || '<p class="empty">Nothing matches on this day.</p>'}</div>
+      ${editing ? `<div class="addrow"><button class="addbtn" data-add="${esc(d)}">+ Add a session on ${esc(dayLong(d))}</button></div>` : ''}
+    </section>`;
+  }).join('');
+  const noDays = !days().length;
+  $('view').innerHTML = html || (noDays
+    ? `<p class="empty">No sessions yet.${editing ? '' : ''}</p>${editing ? '<div class="addrow"><button class="addbtn" data-add="">+ Add the first session</button></div>' : ''}`
+    : `<p class="empty">No sessions match these filters.</p>`);
+  $('count').textContent = `${shown} of ${total} sessions`;
+  $('filters').hidden = false;
+}
+function renderSpeakers() {
+  $('filters').hidden = true;
+  const ps = speakers.slice().sort((a, b) => a.name.replace(/^\S+\.? /, '').localeCompare(b.name.replace(/^\S+\.? /, '')));
+  const q = st.q.toLowerCase();
+  $('view').innerHTML = `<section class="day"><h2>Speakers <small>${ps.length} on the program</small></h2>
+    ${editing ? '<div class="addrow"><button class="addbtn" data-addspk>+ Add a speaker</button></div>' : ''}
+    <div class="spgrid">${ps.map(p => {
+      const n = sessions.filter(s => list(s.speakers).includes(p.name) && !isBreak(s)).length;
+      const ris = safeUrl(p.ris);
+      return `<article class="spc"><h3>${esc(p.name)}</h3><span class="n">${n} session${n === 1 ? '' : 's'}</span><p>${esc(p.bio)}</p>
+        <div class="links">
+          <a class="lk yt" href="${esc(ytFor(p.name))}" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+          ${ris ? `<a class="lk" href="${esc(ris)}" target="_blank" rel="noopener">Full bio</a>` : ''}
+          <button class="lk btn" data-spk="${esc(p.name)}">Sessions</button>
+          ${editing ? `<button class="lk btn" data-editspk="${esc(p.id)}">Edit</button>` : ''}
+        </div></article>`;
+    }).join('')}</div></section>`;
+}
+function render() {
+  tabs(); buildFilters();
+  $('clear').hidden = !filtering();
+  if (st.view === 'speakers') renderSpeakers(); else renderProgram();
+  $('b-edit').classList.toggle('on', editing);
+  $('b-edit').textContent = editing ? 'Done editing' : 'Edit mode';
+}
+
+/* ---------- speaker sheet ---------- */
+function openSpeaker(name) {
+  const p = spkByName(name);
+  const ss = sorted().filter(s => list(s.speakers).includes(name));
+  $('dp-h').textContent = name;
+  const ris = safeUrl(p?.ris);
+  $('dp-body').innerHTML = `${p?.bio ? `<p style="margin:0">${esc(p.bio)}</p>` : ''}
+    <div class="links"><a class="lk yt" href="${esc(ytFor(name))}" target="_blank" rel="noopener">▶ Watch on YouTube</a>${ris ? `<a class="lk" href="${esc(ris)}" target="_blank" rel="noopener">Full bio on RIS</a>` : ''}${editing && p ? `<button class="lk btn" data-editspk="${esc(p.id)}">Edit</button>` : ''}</div>
+    <h3 style="font-size:19px;margin-top:6px">On the program</h3>
+    <div class="list" style="margin:0">${ss.map(s => `<div style="font-size:14.5px;border-top:1px solid var(--line);padding-top:8px"><b>${esc(dayLong(s.day))} ${esc(t12(s.start))}</b> · ${esc(s.code || catOf(s.category)?.name || '')}<br>${esc(s.title)}</div>`).join('') || '<p class="empty" style="padding:8px 0">No sessions listed.</p>'}</div>
+    <button class="btn" data-filterspk="${esc(name)}">Show only these sessions</button>`;
+  $('d-spk').showModal();
+}
+
+/* ---------- editing ---------- */
+let cur = null, delArmed = false;
+function openSession(id, day) {
+  cur = id ? sessions.find(s => s.id === id) : null;
+  $('ds-h').textContent = cur ? 'Edit session' : 'Add session';
+  $('e-day').value = cur?.day || day || days()[0] || '';
+  $('e-code').value = cur?.code || '';
+  $('e-start').value = cur?.start || '';
+  $('e-end').value = cur?.end || '';
+  $('e-title').value = cur?.title || '';
+  $('e-speakers').value = list(cur?.speakers).join('\n');
+  $('e-cat').innerHTML = cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('e-cat').value = cur?.category || cats[0]?.id || '';
+  $('e-themes').value = list(cur?.themes).join(', ');
+  $('e-subjects').value = list(cur?.subjects).join(', ');
+  $('e-notes').value = cur?.notes || '';
+  $('e-venue').value = cur?.venue || ''; $('e-link').value = cur?.link || '';
+  $('e-del').hidden = !cur; delArmed = false; $('e-del').classList.remove('arm'); $('e-del').textContent = 'Delete';
+  $('d-sess').showModal();
+}
+async function guard(fn, okMsg) {
+  if (!db || !live) { toast('Editing needs the live program. Try again in a moment.'); return false; }
+  try { await fn(); if (okMsg) toast(okMsg); return true; }
+  catch (e) { console.error(e); toast(/perm|denied|forbid|rule/i.test(String(e?.message || e)) ? 'You can view this program but not edit it. Ask the owner for edit access.' : 'Could not save. Check your connection and try again.'); return false; }
+}
+$('f-sess').addEventListener('submit', async e => {
+  e.preventDefault();
+  const data = {
+    day: $('e-day').value, start: $('e-start').value, end: $('e-end').value,
+    code: $('e-code').value.trim(), title: $('e-title').value.trim(),
+    speakers: String($('e-speakers').value).split('\n').map(x => x.trim()).filter(Boolean),
+    category: $('e-cat').value, themes: csv($('e-themes').value), subjects: csv($('e-subjects').value), notes: $('e-notes').value.trim(),
+    venue: $('e-venue').value.trim(), link: $('e-link').value.trim()
+  };
+  if (!data.day || !data.start || !data.title) { toast('Date, start time and title are needed.'); return; }
+  const id = cur?.id || ('s' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6));
+  if (await guard(() => db.doc('sessions/' + id).set(data), cur ? 'Session updated' : 'Session added')) $('d-sess').close();
+});
+$('e-del').addEventListener('click', async () => {
+  if (!cur) return;
+  if (!delArmed) { delArmed = true; $('e-del').classList.add('arm'); $('e-del').textContent = 'Tap again to delete'; return; }
+  if (await guard(() => db.doc('sessions/' + cur.id).delete(), 'Session deleted')) $('d-sess').close();
+});
+
+/* categories */
+let catDraft = [], catDel = new Set();
+function drawCats() {
+  $('catlist').innerHTML = catDraft.map((c, i) => `<div class="catrow"><input aria-label="Category name" data-ci="${i}" data-k="name" value="${esc(c.name)}"><input type="color" aria-label="Colour" data-ci="${i}" data-k="color" value="${esc(/^#[0-9a-f]{6}$/i.test(c.color) ? c.color : '#6b7280')}"><button type="button" class="x" data-cdel="${i}" aria-label="Remove ${esc(c.name)}">×</button></div>`).join('')
+    + '<p class="hint" style="margin:0">Sessions in a removed category show as Uncategorized until you change them. The Break category is shown as a compact row.</p>';
+}
+function openCats() { catDraft = cats.slice().sort((a, b) => (a.order ?? 99) - (b.order ?? 99)).map(c => ({ ...c })); catDel = new Set(); drawCats(); $('d-cats').showModal(); }
+$('catlist').addEventListener('input', e => { const i = e.target.dataset.ci; if (i != null) catDraft[i][e.target.dataset.k] = e.target.value; });
+$('catlist').addEventListener('click', e => { const i = e.target.dataset.cdel; if (i == null) return; const c = catDraft[i]; if (c.id && cats.some(x => x.id === c.id)) catDel.add(c.id); catDraft.splice(i, 1); drawCats(); });
+$('c-add').addEventListener('click', () => { catDraft.push({ id: '', name: 'New category', color: '#2f6f9f' }); drawCats(); const ins = $('catlist').querySelectorAll('input[data-k=name]'); ins[ins.length - 1]?.select(); });
+$('f-cats').addEventListener('submit', async e => {
+  e.preventDefault();
+  const ok = await guard(async () => {
+    for (const id of catDel) await db.doc('categories/' + id).delete();
+    for (const [i, c] of catDraft.entries()) {
+      const name = String(c.name).trim(); if (!name) continue;
+      const id = c.id || (name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'cat') + '-' + Date.now().toString(36).slice(-4);
+      const old = cats.find(x => x.id === c.id);
+      if (old && old.name === name && old.color === c.color && old.order === i + 1) continue;
+      await db.doc('categories/' + id).set({ name, color: c.color, order: i + 1 });
+    }
+  }, 'Categories saved');
+  if (ok) $('d-cats').close();
+});
+
+/* speakers */
+let curP = null, pDel = false;
+function openSpeakerEdit(id) {
+  curP = id ? speakers.find(p => p.id === id) : null;
+  $('de-h').textContent = curP ? 'Edit speaker' : 'Add speaker';
+  $('p-name').value = curP?.name || ''; $('p-bio').value = curP?.bio || ''; $('p-yt').value = curP?.youtube || ''; $('p-ris').value = curP?.ris || '';
+  $('p-del').hidden = !curP; pDel = false; $('p-del').classList.remove('arm'); $('p-del').textContent = 'Delete';
+  if ($('d-spk').open) $('d-spk').close();
+  $('d-spe').showModal();
+}
+$('f-spe').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('p-name').value.trim(); if (!name) return;
+  const data = { name, bio: $('p-bio').value.trim(), youtube: $('p-yt').value.trim(), ris: $('p-ris').value.trim() };
+  const id = curP?.id || name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || ('p' + Date.now().toString(36));
+  if (await guard(() => db.doc('speakers/' + id).set(data), curP ? 'Speaker updated' : 'Speaker added')) $('d-spe').close();
+});
+$('p-del').addEventListener('click', async () => {
+  if (!curP) return;
+  if (!pDel) { pDel = true; $('p-del').classList.add('arm'); $('p-del').textContent = 'Tap again to delete'; return; }
+  if (await guard(() => db.doc('speakers/' + curP.id).delete(), 'Speaker removed')) $('d-spe').close();
+});
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('button,[data-close]'); if (!b) return;
+  const d = b.dataset;
+  if (d.close != null) { b.closest('dialog')?.close(); return; }
+  if (d.star) { picks.has(d.star) ? picks.delete(d.star) : picks.add(d.star); savePicks(); render(); return; }
+  if (d.edit) return openSession(d.edit);
+  if (d.add != null) return openSession(null, d.add);
+  if (d.spk) return openSpeaker(d.spk);
+  if (d.editspk) return openSpeakerEdit(d.editspk);
+  if (d.addspk != null) return openSpeakerEdit(null);
+  if (d.filterspk) { $('d-spk').close(); st.speaker = d.filterspk; location.hash = 'all'; if (st.view === 'all') render(); return; }
+  if (d.theme) { st.theme = d.theme; render(); return; }
+  if (d.subject) { st.subject = d.subject; render(); return; }
+  if (d.cat) { st.cats.has(d.cat) ? st.cats.delete(d.cat) : st.cats.add(d.cat); render(); return; }
+  if (b.id === 'b-cats') return openCats();
+});
+$('q').addEventListener('input', e => { st.q = e.target.value.trim(); render(); });
+$('f-theme').addEventListener('change', e => { st.theme = e.target.value; render(); });
+$('f-subject').addEventListener('change', e => { st.subject = e.target.value; render(); });
+$('f-speaker').addEventListener('change', e => { st.speaker = e.target.value; render(); });
+$('t-breaks').addEventListener('change', e => { st.hideBreaks = e.target.checked; try { localStorage.setItem('ris26-filters', JSON.stringify({ hideBreaks: st.hideBreaks })); } catch {} render(); });
+$('t-tix').addEventListener('change', e => { st.hideTix = e.target.checked; render(); });
+$('t-picks').addEventListener('change', e => { st.picks = e.target.checked; render(); });
+$('clear').addEventListener('click', () => { st.q = ''; $('q').value = ''; st.cats.clear(); st.theme = st.subject = st.speaker = ''; st.picks = false; render(); });
+$('b-edit').addEventListener('click', () => { editing = !editing; render(); });
+
+addEventListener('claude:export', e => e.detail.setRows('#view', sorted().map(s => ({
+  Day: dayLong(s.day) + ', ' + dayDate(s.day), Start: t12(s.start), End: t12(s.end), Session: s.code || '', Title: s.title,
+  Category: catOf(s.category)?.name || '', Speakers: list(s.speakers).join('; '), Subjects: list(s.subjects).join('; '), Themes: list(s.themes).join('; '), Notes: s.notes || '', Venue: s.venue || '', Link: safeUrl(s.link), 'My pick': picks.has(s.id) ? 'Yes' : ''
+}))));
+
+/* ---------- data ---------- */
+readHash(); render();
+fetch('data.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  sessions = (d.sessions || []).map(s => ({ ...s, speakers: list(s.speakers), themes: list(s.themes), subjects: list(s.subjects) }));
+  cats = d.categories || []; speakers = (d.speakers || []).filter(p => typeof p.name === 'string');
+  $('status').innerHTML = d.updated ? 'Last updated ' + esc(d.updated) : '';
+  readHash(); render();
+}).catch(() => { $('status').textContent = 'The program could not be loaded. Please refresh the page.'; });
+}
+</script>
+</body>
+</html>
