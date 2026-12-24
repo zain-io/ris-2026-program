@@ -783,7 +783,7 @@
    "id": "sun-08",
    "day": "2026-12-27",
    "start": "17:30",
-   "end": "18:10",
+   "end": "",
    "code": "",
    "title": "Interlude",
    "speakers": [
@@ -794,7 +794,7 @@
     "Nasheed"
    ],
    "subjects": [],
-   "notes": "Listed at the same time as Session 28 on the official page.",
+   "notes": "Time not listed by RIS. It comes after the 3:45 to 5:30 PM break.",
    "venue": "",
    "link": ""
   },
@@ -952,7 +952,7 @@
    "code": "",
    "title": "Once Upon a Time in Jerusalem",
    "speakers": [
-    "Boona Mohammed",
+    "Boonaa Mohammed",
     "Shaykh Ammar AlShukry",
     "Ilyas Mao",
     "Amin Davis"
@@ -975,7 +975,7 @@
    "start": "20:30",
    "end": "",
    "code": "",
-   "title": "Mo Amer Live at RIS",
+   "title": "Comedy Special with Mo Amer",
    "speakers": [
     "Mo Amer"
    ],
@@ -997,7 +997,7 @@
    "code": "",
    "title": "Once Upon a Time in Makkah: A Theatrical Journey Through the Seerah",
    "speakers": [
-    "Boona Mohammed",
+    "Boonaa Mohammed",
     "Shaykh Ammar AlShukry",
     "Ilyas Mao",
     "Amin Davis"
@@ -1279,11 +1279,11 @@
    "youtube": "https://www.youtube.com/results?search_query=Mo+Amer"
   },
   {
-   "id": "boona-mohammed",
-   "name": "Boona Mohammed",
+   "id": "boonaa-mohammed",
+   "name": "Boonaa Mohammed",
    "bio": "Spoken word poet and performer in the Once Upon a Time theatrical shows.",
    "ris": "",
-   "youtube": "https://www.youtube.com/results?search_query=Boona+Mohammed+poet"
+   "youtube": "https://www.youtube.com/results?search_query=Boonaa+Mohammed+poet"
   },
   {
    "id": "ilyas-mao",
@@ -1300,5 +1300,5 @@
    "youtube": "https://www.youtube.com/results?search_query=Amin+Davis"
   }
  ],
- "updated": "December 19, 2026 at 2:15 PM"
+ "updated": "December 24, 2026 at 11:25 AM"
 }
