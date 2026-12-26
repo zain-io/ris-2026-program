@@ -272,8 +272,12 @@ const ytFor = n => { const p = spkByName(n); return safeUrl(p?.youtube) || 'http
 /* ---------- routing ---------- */
 function readHash() {
   const h = location.hash.slice(1);
-  const ds = days().map(dayKey);
-  st.view = (h === 'all' || h === 'speakers' || ds.includes(h)) ? h : (ds[0] || 'all');
+  const ds = days(), keys = ds.map(dayKey);
+  if (h === 'all' || h === 'speakers' || keys.includes(h)) { st.view = h; return; }
+  let today = '';
+  try { today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto' }).format(new Date()); } catch {}
+  const pick = ds.includes(today) ? today : (ds.length && today > ds[ds.length - 1] ? ds[ds.length - 1] : ds[0]);
+  st.view = pick ? dayKey(pick) : 'all';
 }
 addEventListener('hashchange', () => { readHash(); render(); scrollTo({ top: 0 }); });
 
