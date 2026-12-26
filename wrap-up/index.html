@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIS 2026 wrap-up, unofficial guide</title>
+<meta name="claude:search" content="An unofficial wrap-up of the Reviving the Islamic Spirit 2026 convention, organized by speaker. Each speaker has one takeaway statement, a few supporting points, their themes and their RIS sessions, drawn from their past lectures, books and writing. Filter by theme or search by name.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#14201f,#ece9e2);--mute:light-dark(#5f5b52,#a8a294);--line:light-dark(#e6e3dc,#2c2a26);--card:light-dark(#ffffff,#1a1917);--soft:light-dark(#f6f4ef,#201f1c);--gold:light-dark(#8a6400,#e2b84a);--goldbg:#c99a2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Raleway,Inter,sans-serif;font-weight:600;line-height:1.15;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--goldbg);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#0d0d0d;color:#f3efe2;padding:32px 0 28px;border-bottom:3px solid #c99a2e}
+header h1{color:#e2b84a;font-size:clamp(32px,6vw,50px);line-height:1.05}
+header p{margin:8px 0 0;color:#cfcabd;font-size:16px;max-width:62ch}
+header .by{margin-top:12px;font-size:14px;color:#e2b84a}
+header .by span{color:#cfcabd}
+header a{color:#e2b84a}
+.note{margin-top:16px;font-size:13.5px;color:#a8a294;max-width:70ch}
+</style>
+<header>
+  <div class="wrap">
+    <h1>RIS 2026 wrap-up</h1>
+    <p>What each speaker brought to Reviving the Islamic Spirit 2026, in one line, with the themes and sessions behind it.</p>
+    <p class="by">Brought to you by Zain <span id="upd"></span> · <a href="../">See the full program</a></p>
+    <p class="note">These takeaways are our own summaries, not quotes. They are drawn from each speaker's past lectures, books, interviews and published bios, matched to the topics of their RIS 2026 sessions. Sources are listed under each speaker. This is an unofficial guide and is not affiliated with RIS.</p>
+  </div>
+</header>
+
+<style>
+.themes{padding:26px 0 8px}
+.themes h2{font-size:24px}
+.themes p{margin:4px 0 14px;color:var(--mute);font-size:14px}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px 18px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;border:0;background:none;padding:6px 0;text-align:left;min-height:44px}
+.bar span{font-size:14.5px;font-weight:600}
+.bar b{font-size:13px;color:var(--mute);font-weight:500}
+.bar i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--soft);overflow:hidden;display:block}
+.bar i::after{content:"";display:block;height:100%;width:var(--w);background:var(--goldbg);border-radius:3px}
+.bar[aria-pressed=true] span{color:var(--gold)}
+.bar[aria-pressed=true] i{outline:2px solid var(--goldbg)}
+</style>
+<section class="wrap themes">
+  <h2>The big themes</h2>
+  <p>How many speakers each theme runs through. Tap one to see those speakers.</p>
+  <div class="bars" id="bars"></div>
+</section>
+
+<style>
+.tools{position:relative;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0;z-index:5}
+@media(min-width:900px){.tools{position:sticky;top:0}}
+.trow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#q{flex:1 1 240px;min-height:44px;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:0 14px;font-size:16px}
+#count{font-size:13px;color:var(--mute)}
+#clear{border:0;background:none;color:var(--gold);font-weight:600;font-size:14px;min-height:44px;padding:0 6px}
+</style>
+<section class="tools">
+  <div class="wrap trow">
+    <input id="q" type="search" placeholder="Search a speaker, theme or topic" aria-label="Search">
+    <button id="clear" hidden>Clear filter</button>
+    <span id="count"></span>
+  </div>
+</section>
+
+<style>
+main{padding:18px 0 64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:14px}
+.sp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.sp h3{font-size:22px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:2px 9px;font-size:12.5px;min-height:28px}
+.tag[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stmt{margin:0;font-family:Raleway,Inter,sans-serif;font-size:clamp(18px,2.4vw,20px);line-height:1.4;font-weight:600;color:var(--ink)}
+.stmt::before{content:"Takeaway";display:block;font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:var(--gold);margin-bottom:4px}
+ul.pts{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
+.at{font-size:13.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.at b{color:var(--ink);font-weight:600}
+.at ul{margin:4px 0 0;padding-left:18px;display:grid;gap:3px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.lk{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;background:var(--soft)}
+.lk.yt{background:#c4302b;border-color:#c4302b;color:#fff}
+details.src{font-size:13px;color:var(--mute)}
+details.src summary{cursor:pointer;min-height:32px;display:flex;align-items:center}
+details.src a{color:var(--gold);overflow-wrap:anywhere}
+details.src ul{margin:4px 0 0;padding-left:18px}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color:var(--mute)}
+footer a{color:var(--gold)}
+</style>
+<main class="wrap">
+  <p id="status" class="empty">Loading the wrap-up…</p>
+  <div class="grid" id="grid"></div>
+</main>
+<footer><div class="wrap">Unofficial guide by Zain. Session times and titles come from the official <a href="https://risconvention.com/program/">RIS program</a>. YouTube links open a search of each speaker's talks. <a href="../">Back to the program</a></div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? String(u) : '';
+const st = { q: '', theme: '' };
+let W = [], prog = { sessions: [], speakers: [] };
+
+const parseDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return new Date(y, (m || 1) - 1, dd || 1); };
+const dayShort = d => parseDay(d).toLocaleDateString('en-US', { weekday: 'short' });
+const t12 = t => { if (!t) return ''; const [h, m] = t.split(':').map(Number); return `${(h % 12) || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+const surname = n => n.replace(/^(Shaykha?|Imam|Ustadha?|Dr\.|Mufti|Sister)\s+/, '');
+
+function sessionsFor(name) {
+  return prog.sessions.filter(s => Array.isArray(s.speakers) && s.speakers.includes(name) && s.category !== 'break')
+    .sort((a, b) => (a.day + a.start).localeCompare(b.day + b.start));
+}
+function themeCounts() {
+  const m = new Map();
+  W.forEach(s => s.themes.forEach(t => m.set(t, (m.get(t) || 0) + 1)));
+  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
+function drawBars() {
+  const tc = themeCounts().filter(([, n]) => n > 1).slice(0, 12);
+  const max = tc.length ? tc[0][1] : 1;
+  $('bars').innerHTML = tc.map(([t, n]) => `<button class="bar" data-theme="${esc(t)}" aria-pressed="${st.theme === t}"><span>${esc(t)}</span><b>${n} speakers</b><i style="--w:${Math.round(n / max * 100)}%"></i></button>`).join('');
+}
+function match(s) {
+  if (st.theme && !s.themes.includes(st.theme)) return false;
+  if (st.q) {
+    const hay = [s.name, s.statement, ...s.points, ...s.themes, ...sessionsFor(s.name).map(x => x.title)].join(' ').toLowerCase();
+    if (!st.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+function card(s) {
+  const p = prog.speakers.find(x => x.name === s.name) || {};
+  const yt = safeUrl(p.youtube) || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.name + ' lecture');
+  const ris = safeUrl(p.ris);
+  const ss = sessionsFor(s.name);
+  return `<article class="sp">
+    <h3>${esc(s.name)}</h3>
+    <div class="tags">${s.themes.map(t => `<button class="tag" data-theme="${esc(t)}" aria-pressed="${st.theme === t}">${esc(t)}</button>`).join('')}</div>
+    <p class="stmt">${esc(s.statement)}</p>
+    <ul class="pts">${s.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    ${ss.length ? `<div class="at"><b>At RIS 2026</b><ul>${ss.map(x => `<li>${esc(dayShort(x.day))} ${esc(t12(x.start))} · ${esc(x.title)}</li>`).join('')}</ul></div>` : ''}
+    <div class="links"><a class="lk yt" href="${esc(yt)}" target="_blank" rel="noopener">▶ Hear them on YouTube</a>${ris ? `<a class="lk" href="${esc(ris)}" target="_blank" rel="noopener">RIS bio</a>` : ''}</div>
+    <details class="src"><summary>Sources (${s.sources.length})</summary><ul>${s.sources.filter(x => safeUrl(x.url)).map(x => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('')}</ul></details>
+  </article>`;
+}
+function render() {
+  drawBars();
+  const list = W.filter(match);
+  $('grid').innerHTML = list.map(card).join('');
+  $('status').hidden = !!list.length;
+  if (!list.length) $('status').textContent = 'No speakers match.';
+  $('count').textContent = `${list.length} of ${W.length} speakers` + (st.theme ? ` · ${st.theme}` : '');
+  $('clear').hidden = !(st.theme || st.q);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-theme]'); if (!b) return;
+  st.theme = st.theme === b.dataset.theme ? '' : b.dataset.theme; render();
+  if (st.theme) document.querySelector('.tools').scrollIntoView({ block: 'start' });
+});
+$('q').addEventListener('input', e => { st.q = e.target.value.trim(); render(); });
+$('clear').addEventListener('click', () => { st.q = ''; st.theme = ''; $('q').value = ''; render(); });
+addEventListener('claude:export', e => e.detail.setRows('#grid', W.map(s => ({ Speaker: s.name, Takeaway: s.statement, Points: s.points.join(' | '), Themes: s.themes.join(', ') }))));
+
+Promise.all([
+  fetch('wrapup.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }),
+  fetch('../data.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : { sessions: [], speakers: [] }).catch(() => ({ sessions: [], speakers: [] }))
+]).then(([w, d]) => {
+  W = (w.speakers || []).slice().sort((a, b) => surname(a.name).localeCompare(surname(b.name)));
+  prog = d;
+  if (w.updated) $('upd').textContent = '· Updated ' + w.updated;
+  render();
+}).catch(() => { $('status').textContent = 'The wrap-up could not be loaded. Please refresh the page.'; });
+}
+</script>
+</body>
+</html>
