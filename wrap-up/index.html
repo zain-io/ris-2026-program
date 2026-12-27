@@ -36,7 +36,7 @@ header a{color:#e2b84a}
     <h1>RIS 2026 wrap-up</h1>
     <p>Missed a lecture, or couldn't make it to RIS this year? Here is what each speaker brought to Reviving the Islamic Spirit 2026, in one line, with the themes and sessions behind it.</p>
     <p class="by">Brought to you by Zain <span id="upd"></span> · <a href="../#all">See the full program</a></p>
-    <p class="note">These takeaways are our own summaries, not quotes. They are drawn from each speaker's past lectures, books, interviews and published bios, matched to the topics of their RIS 2026 sessions. Sources are listed under each speaker. This is an unofficial guide and is not affiliated with RIS.</p>
+    <p class="note">These takeaways are our own summaries, not quotes. They are drawn from each speaker's past lectures, books, interviews and published bios, matched to the topics of their RIS 2026 sessions. Each key idea links to the Qur'an verse, hadith or article it rests on, and the sources for each takeaway are listed under each speaker. This is an unofficial guide and is not affiliated with RIS.</p>
   </div>
 </header>
 
@@ -86,6 +86,7 @@ main{padding:18px 0 64px}
 .stmt{margin:0;font-family:Raleway,Inter,sans-serif;font-size:clamp(18px,2.4vw,20px);line-height:1.4;font-weight:600;color:var(--ink)}
 .stmt::before{content:"Takeaway";display:block;font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:var(--gold);margin-bottom:4px}
 .ptsh{margin:0 0 -6px;font-size:12px;font-weight:600;color:var(--gold)}
+.ref{display:block;font-size:12.5px;margin-top:2px}.ref a{color:var(--gold);text-decoration:none;white-space:nowrap}.ref a:hover{text-decoration:underline}
 ul.pts{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
 .at{font-size:13.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
 .at b{color:var(--ink);font-weight:600}
@@ -151,7 +152,7 @@ function card(s) {
     <h3>${esc(s.name)}</h3>
     <div class="tags">${s.themes.map(t => `<button class="tag" data-theme="${esc(t)}" aria-pressed="${st.theme === t}">${esc(t)}</button>`).join('')}</div>
     <p class="stmt">${esc(s.statement)}</p>
-    <p class="ptsh">Key ideas</p><ul class="pts">${s.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <p class="ptsh">Key ideas</p><ul class="pts">${s.points.map((x, i) => `<li>${esc(x)}${(s.refs && s.refs[i] || []).filter(r => safeUrl(r.url)).length ? ` <span class="ref">${s.refs[i].filter(r => safeUrl(r.url)).map(r => `<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.label)}</a>`).join(' · ')}</span>` : ''}</li>`).join('')}</ul>
     ${ss.length ? `<div class="at"><b>At RIS 2026</b><ul>${ss.map(x => `<li>${esc(dayShort(x.day))} ${esc(t12(x.start))} · ${esc(x.title)}</li>`).join('')}</ul></div>` : ''}
     <div class="links"><a class="lk yt" href="${esc(yt)}" target="_blank" rel="noopener">▶ Hear them on YouTube</a>${ris ? `<a class="lk" href="${esc(ris)}" target="_blank" rel="noopener">RIS bio</a>` : ''}</div>
     <details class="src"><summary>Sources (${s.sources.length})</summary><ul>${s.sources.filter(x => safeUrl(x.url)).map(x => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('')}</ul></details>
